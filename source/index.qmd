@@ -79,7 +79,12 @@ Ce cours est en contrôle continu intégral.
 La note sera constituée de :
 
 - [une note de projet](https://observablehq.com/@sd-progwebdataviz/tp-note-2026-2027) (50%) - ce projet sera réalisé seul ou en binôme (à rendre pour le 10/12/2026 à 20h00),
-- un TP noté (50%) - ce TP individuel sera réalisé en salle (date à définir).
+- un TP noté (50%) - ce TP individuel sera réalisé en salle (le 09/12/2026).
+
+## Exemple d'examen d'une année précédente 
+
+- [Sujet 2024-2025](./TP-eval-2024-2025.html)
+- [Exemple de résultat attendu](./data/Correction-TP-Velib.zip)
 
 ## Ressources utiles
 
